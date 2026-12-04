@@ -1,0 +1,21 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Runtime storage (keep the folders, ignore their contents)
+storage/backups/*
+storage/exports/*
+storage/logs/*
+!storage/backups/.gitkeep
+!storage/exports/.gitkeep
+!storage/logs/.gitkeep
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor/tooling
+.idea/
+.vscode/
