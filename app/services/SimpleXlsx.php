@@ -257,8 +257,8 @@ class SimpleXlsx
             . '<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" '
             . 'xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" '
             . 'xmlns:dcmitype="http://purl.org/dc/dcmitype/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">'
-            . '<dc:creator>Royalfoam Sales System</dc:creator>'
-            . '<cp:lastModifiedBy>Royalfoam Sales System</cp:lastModifiedBy>'
+            . '<dc:creator>RetailPulse Sales System</dc:creator>'
+            . '<cp:lastModifiedBy>RetailPulse Sales System</cp:lastModifiedBy>'
             . '<dcterms:created xsi:type="dcterms:W3CDTF">' . gmdate('Y-m-d\TH:i:s\Z') . '</dcterms:created>'
             . '<dcterms:modified xsi:type="dcterms:W3CDTF">' . gmdate('Y-m-d\TH:i:s\Z') . '</dcterms:modified>'
             . '</cp:coreProperties>';
@@ -266,7 +266,7 @@ class SimpleXlsx
         $files['docProps/app.xml'] = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
             . '<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties" '
             . 'xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes">'
-            . '<Application>Royalfoam Sales System</Application></Properties>';
+            . '<Application>RetailPulse Sales System</Application></Properties>';
 
         // workbook.xml
         $sheetTags = '';

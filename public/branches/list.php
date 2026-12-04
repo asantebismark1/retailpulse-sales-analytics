@@ -12,7 +12,7 @@ include __DIR__ . '/../../app/includes/header.php';
   <div>
     <div class="page-eyebrow">Network</div>
     <h2 class="page-heading-title">Branches</h2>
-    <p class="page-heading-sub">Every outlet in the Royalfoam sales network.</p>
+    <p class="page-heading-sub">Every outlet in the sales network.</p>
   </div>
   <?php if (Auth::can('manage_branches')): ?>
     <a class="btn btn-sm btn-accent" href="<?= BASE_URL ?>/branches/new.php">New Branch</a>

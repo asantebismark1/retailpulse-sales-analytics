@@ -1,81 +1,9 @@
 /* ==========================================================================
-   Typography — SF Pro Display Font Declarations
+   Typography — system font stack (no bundled font files)
    ========================================================================== */
-@font-face {
-  font-family: 'SF Pro Display';
-  src: url('../font/SFPRODISPLAYREGULAR.OTF') format('opentype');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'SF Pro Display';
-  src: url('../font/SFPRODISPLAYMEDIUM.OTF') format('opentype');
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'SF Pro Display';
-  src: url('../font/SFPRODISPLAYBOLD.OTF') format('opentype');
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'SF Pro Display';
-  src: url('../font/SFPRODISPLAYBOLD.OTF') format('opentype');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'SF Pro Display';
-  src: url('../font/SFPRODISPLAYTHINITALIC.OTF') format('opentype');
-  font-weight: 100;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'SF Pro Display';
-  src: url('../font/SFPRODISPLAYLIGHTITALIC.OTF') format('opentype');
-  font-weight: 300;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'SF Pro Display';
-  src: url('../font/SFPRODISPLAYSEMIBOLDITALIC.OTF') format('opentype');
-  font-weight: 600;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'SF Pro Display';
-  src: url('../font/SFPRODISPLAYHEAVYITALIC.OTF') format('opentype');
-  font-weight: 800;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'SF Pro Display';
-  src: url('../font/SFPRODISPLAYBLACKITALIC.OTF') format('opentype');
-  font-weight: 900;
-  font-style: italic;
-  font-display: swap;
-}
-
 /*
-  Royalfoam Sales Intelligence — design tokens.
-  Direction: Minimalism & Swiss Style, built around the deep-purple Royalfoam mark.
+  RetailPulse Sales Intelligence — design tokens.
+  Direction: Minimalism & Swiss Style, built around a deep-purple brand accent.
 */
 :root {
   --color-bg: #F5F5F7;
@@ -106,10 +34,10 @@
   --radius: 16px;
   --radius-sm: 12px;
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
-  --font-display: 'SF Pro Display', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-body: 'SF Pro Display', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --bs-body-font-family: var(--font-body);
-  --font-mono: 'SF Pro Display', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
   --sidebar-width: 248px;
 }
 

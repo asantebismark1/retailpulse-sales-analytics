@@ -6,7 +6,7 @@ function cssValue(name, fallback) {
 }
 
 // Pages may supply their own typography/colours before loading this file.
-const CHART_FONT = window.CHART_FONT || "'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif";
+const CHART_FONT = window.CHART_FONT || "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif";
 
 if (typeof Chart !== 'undefined') {
   Chart.defaults.font.family = CHART_FONT;
@@ -14,7 +14,7 @@ if (typeof Chart !== 'undefined') {
   Chart.defaults.color = '#86868B';
 }
 
-// When web fonts finish loading, update any already-rendered charts so canvas text displays crisp SF Pro Display
+// When the system font stack is ready, update any already-rendered charts so canvas text stays crisp
 if (typeof document !== 'undefined' && document.fonts && document.fonts.ready) {
   document.fonts.ready.then(() => {
     if (typeof Chart !== 'undefined' && Chart.instances) {

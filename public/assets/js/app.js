@@ -67,7 +67,7 @@ function toggleTheme() {
   document.body.setAttribute('data-theme', next);
   document.cookie = 'theme=' + next + '; path=/; max-age=' + (60 * 60 * 24 * 365) + '; SameSite=Lax';
   updateThemeIcon(next);
-  document.dispatchEvent(new CustomEvent('royalfoam:themechange', { detail: { theme: next } }));
+  document.dispatchEvent(new CustomEvent('retailpulse:themechange', { detail: { theme: next } }));
 }
 function updateThemeIcon(theme) {
   const cb = document.getElementById('themeToggleCheckbox');

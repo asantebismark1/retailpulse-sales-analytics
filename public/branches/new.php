@@ -29,7 +29,7 @@ include __DIR__ . '/../../app/includes/header.php';
   <div>
     <div class="page-eyebrow">Network</div>
     <h2 class="page-heading-title">New Branch</h2>
-    <p class="page-heading-sub">Add an outlet to the Royalfoam sales network.</p>
+    <p class="page-heading-sub">Add an outlet to the sales network.</p>
   </div>
 </div>
 

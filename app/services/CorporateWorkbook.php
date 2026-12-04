@@ -67,7 +67,7 @@ class CorporateWorkbook
 
     public function __construct(array $options)
     {
-        $this->company       = $options['company'] ?? (class_exists('CompanySetting') ? CompanySetting::get() : ['company_name' => 'Royalfoam Ghana Ltd.']);
+        $this->company       = $options['company'] ?? (class_exists('CompanySetting') ? CompanySetting::get() : ['company_name' => 'RetailPulse Demo Ltd.']);
         $this->periodLabel   = (string) ($options['period_label'] ?? '');
         $this->granularity   = (string) ($options['granularity'] ?? 'monthly');
         $this->start         = (string) ($options['start'] ?? date('Y-m-01'));
@@ -103,7 +103,7 @@ class CorporateWorkbook
             ? ($this->branchCatalog[$this->branchId]['branch_name'] ?? 'Branch')
             : 'All Branches';
         $scope = trim((string) preg_replace('/[^A-Za-z0-9]+/', '_', $scope), '_');
-        return 'Royalfoam_Sales_Report_' . $scope . '_' . date('Ymd_His') . '.xlsx';
+        return 'RetailPulse_Sales_Report_' . $scope . '_' . date('Ymd_His') . '.xlsx';
     }
 
     /* ================================================================== */
@@ -766,7 +766,7 @@ class CorporateWorkbook
         $s = $this->xlsx->addSheet('Cover', '1C1C1E');
         $this->xlsx->setColumns($s, [6, 28, 17, 14, 14, 12, 13, 11]);
 
-        $company = (string) ($this->company['company_name'] ?? 'Royalfoam Ghana Ltd.');
+        $company = (string) ($this->company['company_name'] ?? 'RetailPulse Demo Ltd.');
 
         $row = $this->xlsx->addRow($s, [SimpleXlsx::t(strtoupper($company), SimpleXlsx::ST_SECTION)], 30);
         $this->xlsx->mergeRow($s, $row, 8);
@@ -2145,7 +2145,7 @@ class CorporateWorkbook
         $this->bullets($s, $row, $definitions);
 
         $this->sectionBand($s, $row, 'DATA SOURCE');
-        $this->noteRow($s, $row, 'Data is sourced from the sales and sale_details tables of the Royalfoam sales system. Branch, category and product names are taken from the master records at the time of export. No stock, purchasing or returns data is included in this workbook.');
+        $this->noteRow($s, $row, 'Data is sourced from the sales and sale_details tables of the RetailPulse sales system. Branch, category and product names are taken from the master records at the time of export. No stock, purchasing or returns data is included in this workbook.');
 
         $this->sectionBand($s, $row, 'WORKBOOK STRUCTURE');
         $structure = [
@@ -2163,6 +2163,6 @@ class CorporateWorkbook
         $this->noteRow($s, $row, 'All monetary values are presented in Ghana Cedis (' . $this->currency . ') and rounded to two decimal places. Percentages are rounded to one decimal place unless otherwise stated. Totals may differ from the sum of displayed components by a negligible rounding amount.');
 
         $this->sectionBand($s, $row, 'CONFIDENTIALITY');
-        $this->noteRow($s, $row, 'This document contains commercially sensitive information. It is intended solely for the authorised management recipients of ' . (string) ($this->company['company_name'] ?? 'Royalfoam Ghana Ltd.') . '. Unauthorised distribution, reproduction or disclosure is prohibited.');
+        $this->noteRow($s, $row, 'This document contains commercially sensitive information. It is intended solely for the authorised management recipients of ' . (string) ($this->company['company_name'] ?? 'RetailPulse Demo Ltd.') . '. Unauthorised distribution, reproduction or disclosure is prohibited.');
     }
 }
