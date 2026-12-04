@@ -4,6 +4,16 @@ A full-stack sales analysis and business-intelligence dashboard built with **PHP
 
 > **Portfolio demo.** All branches, products, users, targets, and sales in `database/seed.sql` are fictional and generated for demonstration. No employer, customer, or production data is included.
 
+## Screenshots
+
+![Dashboard with KPIs, branch ranking, and trend charts](docs/screenshots/dashboard.png)
+
+| Reports | Analytics |
+|---|---|
+| ![Sales summary report with charts and export controls](docs/screenshots/reports.png) | ![Branch analytics with ranked performance](docs/screenshots/analytics.png) |
+
+![Sales list with filters and pagination](docs/screenshots/sales.png)
+
 ## Demo accounts
 
 | Role | Username | Password |
@@ -132,4 +142,4 @@ This repository is a sanitized portfolio version of a sales-reporting project. I
 
 ## Status
 
-Portfolio project — actively being polished. Screenshots and a hosted demo link will be added.
+Portfolio project — actively being polished. Screenshots are included above; a hosted demo link will be added.
